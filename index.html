@@ -217,7 +217,7 @@
 
   <script>
     function abrirWhatsAppDirecto(texto) {
-      nio = "https://" + "api." + "whatsapp.com" + "/send?phone=56984487244&text=";
+      const dominio = "https://" + "api." + "whatsapp.com" + "/send?phone=56984487244&text=";
       window.open(dominio + encodeURIComponent(texto), "_blank");
     }
 
